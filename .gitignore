@@ -1,0 +1,58 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# CMake build directories and files
+/build/
+/out/
+CMakeCache.txt
+CMakeFiles/
+CMakeSettings.json
+CMakePresets.json
+/build*/
+/vcpkg/
+
+# Local settings or configuration
+/data/settings.cfg
+
+# Visual Studio / VS Code temp files
+.vs/
+.vscode/
+*.user
+*.suo
+*.db
+*.opendb
+
+# OS generated/temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
